@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "VisionForge",
+      "hasCanvas": false,
+      "bodyTextLen": 1212,
+      "bodyTextHash": "552965cefb636a45aafef179ab38d7cf469c16d3d36944736e73888d709d69f4",
+      "bodyTextPrefix": "VF VisionForge Generate. Question. Validate. Evaluate. Dashboard",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "VisionForge",
+      "hasCanvas": false,
+      "bodyTextLen": 1212,
+      "bodyTextHash": "2996a688dc2e1e6c5719f977d3d526694863d8f9ed1229ea38813b4ee4be961a",
+      "bodyTextPrefix": "VF VisionForge Generate. Question. Validate. Evaluate. VISUAL TA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

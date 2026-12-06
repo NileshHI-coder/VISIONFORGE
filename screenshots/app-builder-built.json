@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "VisionForge",
+      "hasCanvas": false,
+      "bodyTextLen": 377,
+      "bodyTextHash": "aa424c923b72cb55e9dcae44628525e5b039ff5628e970f14e1f53d4f10799e6",
+      "bodyTextPrefix": "VF VisionForge Generate. Question. Validate. Evaluate. Dashboard",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "VisionForge",
+      "hasCanvas": false,
+      "bodyTextLen": 1212,
+      "bodyTextHash": "2996a688dc2e1e6c5719f977d3d526694863d8f9ed1229ea38813b4ee4be961a",
+      "bodyTextPrefix": "VF VisionForge Generate. Question. Validate. Evaluate. VISUAL TA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text collapsed (1212 -> 377 chars)"
+  ]
+}
